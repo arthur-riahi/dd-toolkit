@@ -1,0 +1,378 @@
+{
+ "_comment": "Dictionnaire de reconnaissance. Libellés comparés après normalisation (majuscules, sans accents, espaces simples, sans ponctuation finale). Enrichir à chaque nouveau dossier.",
+ "rubriques": {
+  "Brut": [
+   "BRUT",
+   "SALAIRE BRUT",
+   "TOTAL BRUT",
+   "REMUNERATION BRUTE",
+   "BRUT TOTAL",
+   "BRUT SOCIAL",
+   "TOTAL SALAIRE BRUT",
+   "GROSS",
+   "GROSS PAY",
+   "GROSS SALARY"
+  ],
+  "Charges patronales": [
+   "RETENUES P",
+   "RETENUES P.",
+   "COTISATIONS PATRONALES",
+   "CHARGES PATRONALES",
+   "PART PATRONALE",
+   "TOTAL PATRONAL",
+   "TOTAL CHARGES PATRONALES",
+   "COTIPAT",
+   "TOTAL COTISATIONS PATRONALES",
+   "COT PATRONALES",
+   "COT.PATRONALES",
+   "EMPLOYER CONTRIBUTIONS"
+  ],
+  "Heures": [
+   "TOTAL HEURES",
+   "HEURES PAYEES",
+   "HEURES REMUNEREES",
+   "NB HEURES",
+   "NOMBRE D HEURES",
+   "TOTAL DES HEURES",
+   "HEURES TOTALES"
+  ],
+  "Bonus": [
+   "HEURES SUPPL",
+   "HEURES SUPPL.",
+   "HEURES SUPPLEMENTAIRES",
+   "HEURES COMPL",
+   "HEURES COMPL.",
+   "HEURES COMPLEMENTAIRES",
+   "RETENUES S DEDUCTIBLES",
+   "RETENUES S. DEDUCTIBLES",
+   "RETENUES S NON DEDUCTIBLES",
+   "RETENUES S. NON DEDUCTIBLES",
+   "COTISAL",
+   "COTISATIONS SALARIALES",
+   "NET A PAYER",
+   "NETPAIE",
+   "NET BULLETIN",
+   "AVANTUR",
+   "AVANTAGES EN NATURE",
+   "TOTALHS",
+   "TOTALHC",
+   "HEURES SUPP",
+   "OVERTIME"
+  ],
+  "Jours": [
+   "JOURS TRAVAILLES",
+   "NB JOURS TRAVAILLES",
+   "NOMBRE DE JOURS TRAVAILLES",
+   "JOURS DE PRESENCE",
+   "NB JOURS DE PRESENCE",
+   "JOURS PAYES",
+   "TOTAL JOURS",
+   "DAYS WORKED"
+  ],
+  "Ignoré": [
+   "BASE CSG",
+   "NET IMPOSABLE",
+   "NETIMPO",
+   "MONTANT PAS",
+   "TAUX PAS",
+   "NET AVANT PAS",
+   "DIVERS -",
+   "DIVERS +",
+   "DIVERS",
+   "BRUT ABATTU",
+   "BRUT FISCAL",
+   "PLAFOND SS",
+   "CUMUL PLAFOND",
+   "BASE COTISATIONS",
+   "TRANCHE A",
+   "TRANCHE B",
+   "TRANCHE C",
+   "TRANCHE 1",
+   "TRANCHE 2",
+   "GAIN TEPA",
+   "NET AVANT IMPOT",
+   "PLAFOND SECURITE SOCIALE",
+   "TRANCHE A AGIRC ARRCO",
+   "TRANCHE B AGIRC ARRCO",
+   "TRANCHE C AGIRC ARRCO",
+   "TRANCHE 2 AGIRC ARRCO",
+   "SI TRANCHE 2 AGIRC ARRCO",
+   "SI TRANCHE B AGIRC ARRCO",
+   "SI TRANCHE A AGIRC ARRCO",
+   "TRANCHE A AGIRC",
+   "TRANCHE B AGIRC"
+  ]
+ },
+ "colonnes_paie": {
+  "matricule": [
+   "MATRICULE",
+   "MAT",
+   "N MATRICULE",
+   "CODE SALARIE",
+   "ID SALARIE",
+   "EMPLOYEE ID"
+  ],
+  "salarie": [
+   "SALARIE",
+   "NOM PRENOM",
+   "NOM ET PRENOM",
+   "COLLABORATEUR",
+   "EMPLOYE",
+   "NOM COMPLET",
+   "EMPLOYEE"
+  ],
+  "nom": [
+   "NOM",
+   "NOM DE FAMILLE",
+   "LAST NAME"
+  ],
+  "prenom": [
+   "PRENOM",
+   "FIRST NAME"
+  ],
+  "date_debut_contrat": [
+   "DATE DEBUT CONTRAT",
+   "DATE D ENTREE",
+   "DATE ENTREE",
+   "ENTREE",
+   "DEBUT CONTRAT",
+   "DATE D EMBAUCHE"
+  ],
+  "date_fin_contrat": [
+   "DATE SORTIE",
+   "DATE DE SORTIE",
+   "SORTIE",
+   "DATE FIN",
+   "FIN DE CONTRAT",
+   "DATE DE FIN"
+  ],
+  "code_rubrique": [
+   "CODE RUBRIQUE",
+   "RUBRIQUE CODE",
+   "CODE"
+  ],
+  "libelle_rubrique": [
+   "INTITULE RUBRIQUE",
+   "LIBELLE RUBRIQUE",
+   "RUBRIQUE",
+   "LIBELLE"
+  ],
+  "montant": [
+   "MONTANT",
+   "MONTANT SALARIAL",
+   "VALEUR",
+   "MONTANT RUBRIQUE"
+  ],
+  "exercice": [
+   "EXERCICE",
+   "ANNEE",
+   "FY"
+  ],
+  "periode": [
+   "PERIODE",
+   "MOIS",
+   "MOIS DE PAIE"
+  ]
+ },
+ "colonnes_registre": {
+  "matricule": [
+   "MATRICULE",
+   "MAT",
+   "N MATRICULE"
+  ],
+  "salarie": [
+   "SALARIE",
+   "NOM PRENOM",
+   "NOM ET PRENOM",
+   "COLLABORATEUR"
+  ],
+  "nom": [
+   "NOM",
+   "NOM DE FAMILLE"
+  ],
+  "prenom": [
+   "PRENOM",
+   "PRENOMS"
+  ],
+  "etablissement": [
+   "ETABLISSEMENT",
+   "SOCIETE",
+   "ENTITE",
+   "SITE"
+  ],
+  "date_entree": [
+   "DATE ENTREE",
+   "DATE D ENTREE",
+   "DATE D EMBAUCHE",
+   "DATE EMBAUCHE",
+   "ENTREE"
+  ],
+  "date_sortie": [
+   "DATE SORTIE",
+   "DATE DE SORTIE",
+   "FIN DE CONTRAT",
+   "SORTIE",
+   "DATE FIN"
+  ],
+  "emploi": [
+   "EMPLOI",
+   "INTITULE DE POSTE",
+   "POSTE",
+   "FONCTION",
+   "QUALIFICATION EMPLOI"
+  ],
+  "contrat": [
+   "NATURE DU CONTRAT",
+   "TYPE DE CONTRAT",
+   "CONTRAT",
+   "EXTRAS",
+   "CODE ANALYTIQUE",
+   "PARTICULARITES"
+  ],
+  "statut": [
+   "STATUT PROFESSIONNEL",
+   "CATEGORIE SOCIO PROFESSIONNELLE",
+   "CSP",
+   "STATUT",
+   "CATEGORIE"
+  ],
+  "temps_travail": [
+   "TEMPS DE TRAVAIL",
+   "HORAIRE",
+   "DUREE DU TRAVAIL",
+   "TEMPS PARTIEL"
+  ],
+  "sexe": [
+   "SEXE",
+   "GENRE",
+   "CIVILITE"
+  ],
+  "date_naissance": [
+   "DATE DE NAISSANCE",
+   "NAISSANCE",
+   "NE LE"
+  ],
+  "date_anciennete": [
+   "DATE ANCIENNETE",
+   "DATE D ANCIENNETE",
+   "ANCIENNETE"
+  ],
+  "departement": [
+   "DEPARTEMENT",
+   "SERVICE",
+   "DEPARTEMENT / SERVICE",
+   "SERVICE / DEPARTEMENT",
+   "DIRECTION",
+   "POLE",
+   "DEPARTMENT",
+   "EQUIPE",
+   "SECTION"
+  ],
+  "salaire_base": [
+   "SALAIRE DE BASE",
+   "SALAIRE BASE",
+   "SALAIRE MENSUEL",
+   "SALAIRE MENSUEL DE BASE",
+   "SALAIRE MENSUEL BRUT",
+   "REMUNERATION MENSUELLE",
+   "REMUNERATION MENSUELLE BRUTE",
+   "BASE SALARY",
+   "MONTHLY SALARY",
+   "SALAIRE ANNUEL",
+   "REMUNERATION ANNUELLE BRUTE"
+  ]
+ },
+ "colonnes_registre_exclues_par_defaut": [
+  "PAYS DE NATIONALITE",
+  "NATIONALITE",
+  "TITRE DE SEJOUR",
+  "N TITRE DE SEJOUR",
+  "NUMERO DE SECURITE SOCIALE",
+  "N SECURITE SOCIALE",
+  "NIR",
+  "ADRESSE",
+  "IBAN"
+ ],
+ "contrats": {
+  "CDI": [
+   "CDI",
+   "PERMANENTS",
+   "PERMANENT",
+   "CONTRAT A DUREE INDETERMINEE"
+  ],
+  "CDD": [
+   "CDD",
+   "CONTRAT A DUREE DETERMINEE",
+   "CDD SAISONNIER"
+  ],
+  "Extra": [
+   "EXTRA",
+   "EXTRAS",
+   "CDD D USAGE",
+   "CDDU",
+   "EXTRA CDD D USAGE"
+  ],
+  "Apprentissage": [
+   "APPRENTI",
+   "APPRENTISSAGE",
+   "CONTRAT D APPRENTISSAGE",
+   "ALTERNANT",
+   "ALTERNANCE",
+   "CONTRAT DE PROFESSIONNALISATION",
+   "CONTRAT PRO"
+  ],
+  "Stage": [
+   "STAGE",
+   "STAGIAIRE",
+   "STAGIAIRES",
+   "CONVENTION DE STAGE",
+   "CIVP"
+  ]
+ },
+ "statuts": {
+  "Cadre": [
+   "CADRE",
+   "CADRES",
+   "IC",
+   "INGENIEUR ET CADRE"
+  ],
+  "Agent de maîtrise": [
+   "AGENT DE MAITRISE",
+   "AM",
+   "ETAM",
+   "TECHNICIEN",
+   "AGENT DE MAITRISE ET TECHNICIEN"
+  ],
+  "Employé": [
+   "EMPLOYE",
+   "EMPLOYES",
+   "NON CADRE",
+   "AGENT D EXECUTION",
+   "EMPLOYEE"
+  ],
+  "Ouvrier": [
+   "OUVRIER",
+   "OUVRIERS"
+  ],
+  "Apprenti / Stagiaire": [
+   "APPRENTI",
+   "ALTERNANT",
+   "STAGIAIRE",
+   "STAGIAIRE REMUNERE",
+   "STAGIAIRE NON REMUNERE",
+   "ALTERNANTS",
+   "APPRENTIS"
+  ]
+ },
+ "valeurs_vides": [
+  "N.A",
+  "NA",
+  "N/A",
+  "-",
+  "",
+  "0",
+  "NONE",
+  "NAN",
+  "#N/A"
+ ]
+}

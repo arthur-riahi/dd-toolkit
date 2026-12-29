@@ -1,0 +1,178 @@
+{
+ "bailleur": [
+  "bailleur",
+  "loueur",
+  "crédit-bailleur",
+  "credit-bailleur",
+  "société de financement",
+  "etablissement de crédit",
+  "établissement de crédit",
+  "organisme financier",
+  "leasing",
+  "lease",
+  "financement",
+  "RCS"
+ ],
+ "entite_preneuse": [
+  "locataire",
+  "preneur",
+  "crédit-preneur",
+  "credit-preneur",
+  "client",
+  "raison sociale",
+  "SIREN",
+  "SIRET",
+  "dénomination"
+ ],
+ "type_contrat": [
+  "crédit-bail",
+  "credit-bail",
+  "crédit bail",
+  "credit bail",
+  "location avec option d'achat",
+  "LOA",
+  "location longue durée",
+  "LLD",
+  "location financière",
+  "location financiere",
+  "leasing",
+  "contrat de location",
+  "calendrier des loyers",
+  "crédit-preneur"
+ ],
+ "date_debut": [
+  "date de mise à disposition",
+  "mise à disposition",
+  "procès-verbal de livraison",
+  "proces-verbal de livraison",
+  "PV de livraison",
+  "date de livraison",
+  "prise d'effet",
+  "date d'effet",
+  "date de départ",
+  "1ère échéance",
+  "1re échéance",
+  "première échéance",
+  "premier loyer",
+  "date de début",
+  "date de signature",
+  "fait à"
+ ],
+ "duree_mois": [
+  "durée",
+  "duree",
+  "nombre de loyers",
+  "nombre d'échéances",
+  "nombre de mensualités",
+  "nombre de trimestres",
+  "mois",
+  "calendrier des loyers",
+  "échéancier"
+ ],
+ "loyer_ht": [
+  "loyer",
+  "échéance",
+  "echeance",
+  "mensualité",
+  "mensualite",
+  "montant HT",
+  "hors taxes",
+  "H.T.",
+  "HT",
+  "TTC",
+  "redevance",
+  "calendrier des loyers",
+  "montant du loyer",
+  "loyers de"
+ ],
+ "periodicite": [
+  "périodicité",
+  "periodicite",
+  "mensuel",
+  "mensuelle",
+  "trimestriel",
+  "trimestrielle",
+  "semestriel",
+  "annuel",
+  "terme à échoir",
+  "terme échu",
+  "par mois",
+  "par trimestre"
+ ],
+ "valeur_residuelle_ht": [
+  "valeur résiduelle",
+  "valeur residuelle",
+  "option d'achat",
+  "levée d'option",
+  "levee d'option",
+  "prix de levée",
+  "prix d'achat final",
+  "valeur de rachat"
+ ],
+ "valeur_initiale_ht": [
+  "prix d'achat",
+  "prix du bien",
+  "valeur d'acquisition",
+  "valeur du matériel",
+  "valeur du materiel",
+  "montant de l'investissement",
+  "prix catalogue",
+  "montant financé",
+  "montant finance",
+  "coût du bien",
+  "montant du financement",
+  "financement HT",
+  "valeur HT du bien"
+ ],
+ "premier_loyer_majore_ht": [
+  "premier loyer majoré",
+  "1er loyer majoré",
+  "loyer majoré",
+  "apport",
+  "loyer d'avance"
+ ],
+ "numero_contrat": [
+  "contrat n",
+  "n° de contrat",
+  "numéro de contrat",
+  "référence",
+  "dossier n",
+  "n° dossier"
+ ],
+ "immatriculation": [
+  "immatriculation",
+  "immatriculé",
+  "immat"
+ ],
+ "marque_modele": [
+  "marque",
+  "modèle",
+  "modele",
+  "désignation du bien",
+  "désignation",
+  "véhicule",
+  "type du véhicule",
+  "genre"
+ ],
+ "prestations_incluses": [
+  "entretien",
+  "maintenance",
+  "assurance",
+  "assistance",
+  "pneumatiques",
+  "véhicule de remplacement",
+  "prestations"
+ ],
+ "avenant": [
+  "avenant",
+  "modification",
+  "prorogation",
+  "prolongation"
+ ],
+ "siren": [
+  "SIREN",
+  "SIRET",
+  "RCS",
+  "immatriculée au registre"
+ ]
+}
